@@ -1,0 +1,15 @@
+{
+  "version": "2026-12-11-v2",
+  "active": true,
+  "refresh_minutes": 60,
+  "banners": [
+    {
+      "id": "nguyen-mobile-main",
+      "enabled": true,
+      "title": "Nguyên Mobile - Dịch vụ phần mềm & trả góp chuyên sâu",
+      "image_url": "https://raw.githubusercontent.com/TEN_USER_CUA_BAN/nguyen-mobile-banners/main/nguyen-mobile-banner-v1.png",
+      "action_type": "zalo",
+      "action_value": "https://zalo.me/0942415303"
+    }
+  ]
+}
